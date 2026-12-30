@@ -22,10 +22,14 @@ mean and variance of the computed function values.
  Execute the code 
  If any Error, correct it in code and execute again 
  Verify the generated results
-# CALCULATION 
+# CALCULATION & TABULATION
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/276550a8-5a86-42a7-b8de-3c0b9d071a8c" />
 
 
-# TABULATION 
+# OUTPUT
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a95b095a-8661-43e8-bc1c-0af64979060a" />
+
 
 
 # RESULT 
+The mean and variance of a signal has been generated successfully.
